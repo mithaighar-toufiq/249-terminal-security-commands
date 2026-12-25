@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>249 Terminal Security Commands - Cybersecurity</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="logo" aria-hidden="true">
+    <svg viewBox="0 0 64 64" width="56" height="56"><rect x="3" y="8" width="58" height="48" rx="6" fill="#0b120c" stroke="#3f6212" stroke-width="2"/><path d="M14 22 L24 30 L14 38" fill="none" stroke="#a3e635" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><line x1="29" y1="40" x2="46" y2="40" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="15" r="3" fill="#f87171"/><circle cx="43" cy="15" r="3" fill="#fbbf24"/><circle cx="34" cy="15" r="3" fill="#a3e635"/></svg>
+  </div>
+  <div>
+    <p class="kicker">Project 249 - Cybersecurity</p>
+    <h1>Terminal Security Commands</h1>
+    <p class="sub">A simulated Linux terminal for learning defensive security commands safely. Nothing you type here runs on a real system - every output is pretend data built into this page.</p>
+  </div>
+  <div class="badge">SIMULATION ONLY</div>
+</header>
+<main>
+  <section class="layout">
+    <div class="termCard">
+      <div class="termBar">
+        <span class="dot red"></span><span class="dot amber"></span><span class="dot green"></span>
+        <span class="termTitle">learner@tousi-lab: <span id="cwdLabel">/home/learner</span> (simulated)</span>
+        <button type="button" id="btnClear" class="smallBtn">Clear</button>
+      </div>
+      <div id="output" class="output" aria-live="polite"></div>
+      <form id="cmdForm" class="cmdRow" autocomplete="off">
+        <label class="prompt" for="cmdInput"><span id="promptText">learner@tousi-lab:~$</span></label>
+        <input id="cmdInput" type="text" placeholder="type help and press Enter" spellcheck="false" aria-label="Terminal command input">
+        <button type="submit" class="runBtn">Run</button>
+      </form>
+      <p class="hintLine">Keys: Up/Down for history, Tab to autocomplete a command name. Try the chips:</p>
+      <div id="chips" class="chips"></div>
+      <p id="cmdError" class="error" role="alert" hidden></p>
+    </div>
+
+    <aside class="side">
+      <section class="card">
+        <h2>Your progress</h2>
+        <div class="progressWrap"><div id="progressBar" class="progressBar"></div></div>
+        <p id="progressText" class="muted">0 of 6 lessons done, quiz 0 of 5</p>
+        <button type="button" id="btnReset" class="ghostBtn">Reset progress</button>
+      </section>
+      <section class="card">
+        <h2>Lessons</h2>
+        <p class="muted">Run the command named in a lesson inside the terminal to complete it.</p>
+        <ol id="lessonList" class="lessonList"></ol>
+      </section>
+      <section class="card">
+        <h2>Quick quiz</h2>
+        <p id="quizQ" class="quizQ"></p>
+        <div id="quizOptions" class="quizOptions"></div>
+        <p id="quizFeedback" class="muted" aria-live="polite"></p>
+        <div class="quizBtns">
+          <button type="button" id="btnQuizNext" class="ghostBtn">Next question</button>
+          <span id="quizScore" class="muted"></span>
+        </div>
+      </section>
+      <section class="card warn">
+        <h2>Safety rule</h2>
+        <p>Only run security commands on systems you own or have written permission to test. This page cannot touch your real computer, files or network.</p>
+      </section>
+    </aside>
+  </section>
+</main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script>
+</body>
+</html>
